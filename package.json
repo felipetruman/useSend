@@ -39,7 +39,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "turbo": "^2.5.2"
+    "turbo": "^2.9.14"
   },
   "pnpm": {
     "overrides": {
