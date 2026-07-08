@@ -24,7 +24,7 @@
     "@usesend/tailwind-config": "workspace:*",
     "@usesend/typescript-config": "workspace:*",
     "@usesend/ui": "workspace:*",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.10",
     "prettier": "^3.5.3",
     "prettier-plugin-tailwindcss": "^0.6.11",
     "react": "^19.1.0",
